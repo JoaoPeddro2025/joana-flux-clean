@@ -1,0 +1,22 @@
+# caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+
+# outputs / datasets / models (não versionar)
+outputs/
+workspace/outputs/
+datasets/
+workspace/datasets/
+models/
+workspace/models/
+
+# env
+.env
+.venv/
+venv/
+
+# misc
+.DS_Store
